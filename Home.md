@@ -15,3 +15,6 @@ Hide the deleted row in table
 ## textSelection
 select the text when a column is edited. autoFocus must be enabled to use this option
 
+## allowArrowKeyMovement
+This enables the option to move the selection up and down with arrow keys
+
